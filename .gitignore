@@ -1,17 +1,24 @@
-# virtual environment
-env/
-
-# data files
-data/*.npy
-data/HAM10000_images_part_1/
-data/HAM10000_images_part_2/
-
-# models
-models/*.h5
-models/*.pkl
-
-# cache
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
+*.log
 *.DS_Store
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Large data (can regenerate)
+data/*.npy
+data/*.csv
+
+# TensorFlow cache / checkpoints
+checkpoints/
+*.tfrecord
+
+# Jupyter and temporary files
+.ipynb_checkpoints/
+.cache/

@@ -1,0 +1,18 @@
+Model Evaluation Report
+========================
+Test Accuracy: 77.81%
+Test Loss: 20431.4297
+
+              precision    recall  f1-score   support
+
+       akiec       0.00      0.00      0.00        56
+         bcc       0.00      0.00      0.00        82
+         bkl       0.00      0.00      0.00       163
+          df       0.00      0.00      0.00        18
+         mel       0.11      0.10      0.11       125
+          nv       0.81      0.67      0.73      1024
+        vasc       0.03      0.89      0.06        19
+
+    accuracy                           0.48      1487
+   macro avg       0.14      0.24      0.13      1487
+weighted avg       0.57      0.48      0.51      1487
